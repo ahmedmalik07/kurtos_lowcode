@@ -83,3 +83,24 @@ jspm_packages/
 
 # DynamoDB Local files
 .dynamodb/
+
+# new/ Next.js app - ignore build outputs, dependencies, caches, and env files
+/new/node_modules/
+/new/.next/
+/new/.next/cache/
+/new/out/
+/new/.parcel-cache/
+/new/.vercel/
+/new/.turbo/
+/new/.pnpm-store/
+/new/.pnp/
+/new/.DS_Store
+/new/coverage/
+/new/*.tgz
+
+# environment files inside new/
+/new/.env
+/new/.env.local
+/new/.env.development.local
+/new/.env.test.local
+/new/.env.production.local
