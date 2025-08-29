@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kurtos - Delicious Chimney Cakes & Pastries</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/logo.png" alt="Kurtos Logo" class="logo">
+                <span class="brand-name">Kurtos</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="subtitle">Discover Our</span>
+                    <span class="main-title">Delicious Pastries!</span>
+                </h1>
+                <p class="hero-description">
+                    Experience the authentic taste of traditional chimney cakes and artisanal pastries, 
+                    freshly baked with love and the finest ingredients.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">
+                        <i class="fas fa-utensils"></i>
+                        Order Now
+                    </button>
+                    <button class="btn btn-secondary">
+                        <i class="fas fa-play"></i>
+                        Watch Video
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="pastry-showcase">
+                    <div class="pastry-item floating-1">
+                        <div class="pastry-card">
+                            <div class="pastry-img chimney-cake"></div>
+                            <h3>Chimney Cake</h3>
+                        </div>
+                    </div>
+                    <div class="pastry-item floating-2">
+                        <div class="pastry-card">
+                            <div class="pastry-img croissant"></div>
+                            <h3>French Croissant</h3>
+                        </div>
+                    </div>
+                    <div class="pastry-item floating-3">
+                        <div class="pastry-card">
+                            <div class="pastry-img danish"></div>
+                            <h3>Danish Pastry</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-decorations">
+            <div class="decoration decoration-1"></div>
+            <div class="decoration decoration-2"></div>
+            <div class="decoration decoration-3"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Kurtos</h2>
+                    <p class="about-description">
+                        Founded with passion for traditional baking, Kurtos brings you the authentic taste 
+                        of European chimney cakes and artisanal pastries. Each item is carefully crafted 
+                        using time-honored recipes and the finest ingredients.
+                    </p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-leaf"></i>
+                            <span>Fresh Ingredients</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <span>Daily Baked</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <span>Made with Love</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder baker-image"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">All Items</button>
+                <button class="category-btn" data-category="chimney">Chimney Cakes</button>
+                <button class="category-btn" data-category="pastries">Pastries</button>
+                <button class="category-btn" data-category="beverages">Beverages</button>
+            </div>
+            
+            <div class="menu-grid">
+                <!-- Chimney Cakes -->
+                <div class="menu-item" data-category="chimney">
+                    <div class="menu-card">
+                        <div class="menu-image cinnamon-chimney"></div>
+                        <div class="menu-content">
+                            <h3>Cinnamon Sugar Chimney</h3>
+                            <p>Traditional chimney cake rolled in cinnamon sugar</p>
+                            <div class="price">Rs. 350</div>
+                            <button class="add-to-cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="chimney">
+                    <div class="menu-card">
+                        <div class="menu-image nutella-chimney"></div>
+                        <div class="menu-content">
+                            <h3>Nutella Chimney</h3>
+                            <p>Crispy chimney cake filled with creamy Nutella</p>
+                            <div class="price">Rs. 450</div>
+                            <button class="add-to-cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="chimney">
+                    <div class="menu-card">
+                        <div class="menu-image icecream-chimney"></div>
+                        <div class="menu-content">
+                            <h3>Ice Cream Chimney</h3>
+                            <p>Warm chimney cake with vanilla ice cream</p>
+                            <div class="price">Rs. 550</div>
+                            <button class="add-to-cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pastries -->
+                <div class="menu-item" data-category="pastries">
+                    <div class="menu-card">
+                        <div class="menu-image croissant-menu"></div>
+                        <div class="menu-content">
+                            <h3>Butter Croissant</h3>
+                            <p>Flaky, buttery French croissant</p>
+                            <div class="price">Rs. 250</div>
+                            <button class="add-to-cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="pastries">
+                    <div class="menu-card">
+                        <div class="menu-image pain-chocolate"></div>
+                        <div class="menu-content">
+                            <h3>Pain au Chocolat</h3>
+                            <p>Croissant pastry with dark chocolate</p>
+                            <div class="price">Rs. 300</div>
+                            <button class="add-to-cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="pastries">
+                    <div class="menu-card">
+                        <div class="menu-image danish-pastry"></div>
+                        <div class="menu-content">
+                            <h3>Danish Pastry</h3>
+                            <p>Sweet pastry with fruit topping</p>
+                            <div class="price">Rs. 280</div>
+                            <button class="add-to-cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beverages -->
+                <div class="menu-item" data-category="beverages">
+                    <div class="menu-card">
+                        <div class="menu-image coffee"></div>
+                        <div class="menu-content">
+                            <h3>Espresso</h3>
+                            <p>Rich and bold Italian espresso</p>
+                            <div class="price">Rs. 200</div>
+                            <button class="add-to-cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="beverages">
+                    <div class="menu-card">
+                        <div class="menu-image cappuccino"></div>
+                        <div class="menu-content">
+                            <h3>Cappuccino</h3>
+                            <p>Espresso with steamed milk foam</p>
+                            <div class="price">Rs. 250</div>
+                            <button class="add-to-cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="beverages">
+                    <div class="menu-card">
+                        <div class="menu-image hot-chocolate"></div>
+                        <div class="menu-content">
+                            <h3>Hot Chocolate</h3>
+                            <p>Rich and creamy hot chocolate</p>
+                            <div class="price">Rs. 300</div>
+                            <button class="add-to-cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Our Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-image gallery-1"></div>
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image gallery-2"></div>
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image gallery-3"></div>
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image gallery-4"></div>
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image gallery-5"></div>
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image gallery-6"></div>
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Address</h3>
+                            <p>I-8 Markaz, Islamabad, Pakistan</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+92 51 234 5678</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@kurtos.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Hours</h3>
+                            <p>8:00 AM - 10:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="assets/logo.png" alt="Kurtos Logo" class="logo">
+                        <span class="brand-name">Kurtos</span>
+                    </div>
+                    <p>Delicious chimney cakes and pastries made with love and tradition.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> I-8 Markaz, Islamabad</p>
+                    <p><i class="fas fa-phone"></i> +92 51 234 5678</p>
+                    <p><i class="fas fa-envelope"></i> info@kurtos.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Kurtos. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
